@@ -48,7 +48,8 @@
  * [ 6.6 Java consumer ]( ./LESSON_6/6.6_Java_consumer/6.6_Java_consumer.md )
  * [ 6.7 Java consumer- Graceful shutdown ]( ./LESSON_6/6.7_Java_consumer-_Graceful_shutdown/6.7_Java_consumer-_Graceful_shutdown.md )
  * [ 6.8 Java consumer inside consumer group ]( ./LESSON_6/6.8_Java_consumer_inside_consumer_group/6.8_Java_consumer_inside_consumer_group.md )
- * [ 6.9 Java consumer incremental cooperative rebalance and static group membership ]( ./LESSON_6/6.9_Java_consumer_incrementa_rebalance_and_static/6.9_Java_consumer_incrementa_rebalance_and_static.md )
+ 
+* [ 6.9 Java consumer incremental cooperative rebalance and static group membership ]( ./LESSON_6/6.9_Java_consumer_incremental_cooperative_rebalance/6.9_Java_consumer_incremental_cooperative_rebalance.md )
  * [ 6.10 Java consumer incremental cooperative rebalance- Practice ]( ./LESSON_6/6.10_Java_consumer_incremental_cooperative_rebalance-_Practice/6.10_Java_consumer_incremental_cooperative_rebalance-_Practice.md )
  * [ 6.11 Java consumer auto offset commit behavior ]( ./LESSON_6/6.11_Java_consumer_auto_offset_commit_behavior/6.11_Java_consumer_auto_offset_commit_behavior.md )
  * [ 6.12 Programming- Advanced tutorials ]( ./LESSON_6/6.12_Programming-_Advanced_tutorials/6.12_Programming-_Advanced_tutorials.md )
