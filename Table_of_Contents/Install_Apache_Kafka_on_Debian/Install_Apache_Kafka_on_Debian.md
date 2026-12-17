@@ -92,6 +92,16 @@ echo $KAFKA_HOME
 kafka-topics.sh --help
 ```
 
+Open your terminal and run:
+```bash
+kafka-topics.sh --version
+```
+
+Output
+```
+4.4.0
+```
+
 ## 5. Start Kafka
 
 Modern Kafka can run without ZooKeeper using KRaft mode.
