@@ -184,40 +184,4 @@ bin/kafka-console-consumer.sh \
 
 Type messages in the producer terminal and verify they appear in the consumer terminal.
 
-## Optional: Run Kafka as a service
-
-Create a systemd service file:
-
-```bash
-sudo nano /etc/systemd/system/kafka.service
-```
-
-Example:
-
-```
-[Unit]
-Description=Apache Kafka
-After=network.target
- 
-[Service]
-Type=simple
-User=kafka
-ExecStart=/opt/kafka/bin/kafka-server-start.sh /opt/kafka/config/kraft/server.properties
-ExecStop=/opt/kafka/bin/kafka-server-stop.sh
-Restart=on-failure
- 
-[Install]
-WantedBy=multi-user.target
-```
-
-Enable and start:
-
-```bash
-sudo systemctl daemon-reload
-sudo systemctl enable kafka
-sudo systemctl start kafka
-sudo systemctl status kafka
-```
-
-
 # [README](./../../README.md)
