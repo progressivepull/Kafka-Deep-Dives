@@ -147,6 +147,11 @@ kafka-topics.sh \
 --bootstrap-server localhost:9092
 ```
 
+Output
+```
+Created topic test.
+```
+
 List topics:
 
 ```bash
@@ -154,6 +159,11 @@ kafka-topics.sh \
 --list \
 --bootstrap-server localhost:9092
 ```
+
+Output
+```
+test
+````
 
 Start a producer:
 
