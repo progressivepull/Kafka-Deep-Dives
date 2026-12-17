@@ -1,6 +1,14 @@
 # How to install Apache Kafka on Debian
 
-To install Apache Kafka on Debian, follow these steps.
+To install Apache Kafka on Debian, follow these steps. Since you're learning Kafka and Conduktor, I recommend installing Apache Kafka in KRaft mode (without ZooKeeper) on your Debian Linux VM.
+
+We'll install:
+- Apache Kafka
+- Java 21
+- Kafka broker and controller
+- Kafka command-line tools
+- A test topic, producer, and consumer
+Kafka can run locally on your Debian VM without Docker or Kubernetes.
 
 ## 1. Update the system
 
@@ -29,25 +37,73 @@ java -version
 Check the latest version at https://kafka.apache.org/downloads, then download it. Example:
 
 ```bash
-wget https://downloads.apache.org/kafka/3.9.1/kafka_2.13-3.9.1.tgz
+wget https://downloads.apache.org/kafka/4.4.0/kafka_2.13-4.4.0.tgz
 ```
 
 Extract it:
 
 ```bash
-tar -xzf kafka_2.13-3.9.1.tgz
-mv kafka_2.13-3.9.1 kafka
-cd kafka
+tar -xzf kafka_2.13-4.4.0.tgz
 ```
 
-## 4. Start Kafka
+Move Kafka
+```
+sudo mv kafka_2.13-4.4.0 /opt/kafka
+```
+
+Verify the installation:
+```bash
+ls /opt/kafka
+```
+You should see directories such as:
+```
+bin
+config
+libs
+licenses
+NOTICE
+```
+
+## 4. Configure Kafka environment variables
+
+Open your Bash configuration:
+```bash
+nano ~/.bashrc
+```
+
+Add these lines at the bottom:
+```bash
+export KAFKA_HOME=/opt/kafka
+export PATH=$PATH:$KAFKA_HOME/bin
+```
+
+To save changes in the nano text editor, press Ctrl + O, then press Enter to confirm the file name.
+
+**Common Save & Exit Shortcuts**
+
+- **Save without exiting.** Press **Ctrl + O**, then Enter (or press Ctrl + S in modern versions to save immediately without a prompt).
+- **Save and exit.** Press **Ctrl + X**, press **Y** when asked to save the modified buffer, and press Enter to confirm the file name.
+- **Exit without saving.** Press **Ctrl + X**, then press **N**.
+- **Cancel an exit prompt.** Press **Ctrl + C** to return to editing without losing your changes.
+
+Verify:
+```bash
+echo $KAFKA_HOME
+kafka-topics.sh --help
+```
+
+## 5. Start Kafka
 
 Modern Kafka can run without ZooKeeper using KRaft mode.
 
 Generate a cluster ID:
 
 ```bash
+cd /opt/kafka
+
 KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"
+
+echo $KAFKA_CLUSTER_ID
 ```
 
 Format the storage directory:
@@ -62,7 +118,7 @@ bin/kafka-storage.sh format \
 Alternatively, for a single-node server:
 
 ```bash
-bin/kafka-storage.sh format \
+kafka-storage.sh format \
 -t $KAFKA_CLUSTER_ID \
 -c config/kraft/server.properties
 ```
@@ -70,7 +126,7 @@ bin/kafka-storage.sh format \
 Start Kafka:
 
 ```bash
-bin/kafka-server-start.sh config/kraft/server.properties
+kafka-server-start.sh config/kraft/server.properties
 ```
 
 ## 5. Test Kafka
