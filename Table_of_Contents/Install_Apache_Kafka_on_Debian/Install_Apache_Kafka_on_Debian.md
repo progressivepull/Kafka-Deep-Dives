@@ -176,7 +176,7 @@ kafka-console-producer.sh \
 Start a consumer:
 
 ```bash
-bin/kafka-console-consumer.sh \
+kafka-console-consumer.sh \
 --topic test \
 --from-beginning \
 --bootstrap-server localhost:9092
