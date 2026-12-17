@@ -22,7 +22,7 @@ The following examples use Java, Maven, and a local Kafka broker running at loca
 
 ## 2. Kafka Producer and Consumer architecture
 
-<img src="Common_Apache_Kafka_Examples_Using_Java_media/media/image1.png" style="width:6.5in;height:3.0in" />
+<img src="Common_Apache_Kafka_Examples_Using_Java_media/media/image1.png" style="width:6.5in;height:5.0in" />
 
 3. Java code examples
 Example 1 — Simple Kafka Producer
@@ -146,7 +146,7 @@ Here, processOrder() represents your application-specific processing method. If 
 4. Recommended Maven project structure
 
 
-<img src="Common_Apache_Kafka_Examples_Using_Java_media/media/image2.png" style="width:6.5in;height:3.0in" />
+<img src="Common_Apache_Kafka_Examples_Using_Java_media/media/image2.png" style="width:8.5in;height:7.0in" />
 
 
 ## 5. Which examples should you learn first?
