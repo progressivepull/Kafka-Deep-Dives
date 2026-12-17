@@ -160,3 +160,5 @@ I recommend learning them in this order:
 6. Error Handling and Dead Letter Topics — Build more reliable applications.
 7. Kafka Streams — Process data continuously.
 8. Kafka to Databricks — Build a real-time data engineering pipeline.
+
+# [README](./../../README.md)

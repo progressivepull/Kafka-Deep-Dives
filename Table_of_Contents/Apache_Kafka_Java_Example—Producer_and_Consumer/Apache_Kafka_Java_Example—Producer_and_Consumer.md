@@ -312,3 +312,5 @@ Received: key=key-2, value=Hello Kafka Message 2, partition=2, offset=0
 Partition assignments and offsets will vary depending on the topic configuration and previously published messages.
 
 Result: The producer publishes messages to Kafka at localhost:9092, and the consumer retrieves and prints those messages.
+
+# [README](./../../README.md)
