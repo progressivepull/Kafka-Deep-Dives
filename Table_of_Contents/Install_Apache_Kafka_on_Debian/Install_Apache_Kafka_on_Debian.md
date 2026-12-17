@@ -109,10 +109,11 @@ echo $KAFKA_CLUSTER_ID
 Format the storage directory:
 
 ```bash
-bin/kafka-storage.sh format \
---standalone \
--t $KAFKA_CLUSTER_ID \
--c config/kraft/reconfig-server.properties
+kafka-storage.sh format \
+  --standalone \
+  --ignore-formatted \
+  -t $KAFKA_CLUSTER_ID \
+  -c /opt/kafka/config/server.properties
 ```
 
 Alternatively, for a single-node server:
@@ -120,13 +121,17 @@ Alternatively, for a single-node server:
 ```bash
 kafka-storage.sh format \
 -t $KAFKA_CLUSTER_ID \
--c config/kraft/server.properties
+-c /opt/kafka/config/server.properties
+```
+Output
+```
+All of the log directories are already formatted.
 ```
 
 Start Kafka:
 
 ```bash
-kafka-server-start.sh config/kraft/server.properties
+kafka-server-start.sh /opt/kafka/config/server.properties
 ```
 
 ## 5. Test Kafka
@@ -136,7 +141,7 @@ Open another terminal.
 Create a topic:
 
 ```bash
-bin/kafka-topics.sh \
+kafka-topics.sh \
 --create \
 --topic test \
 --bootstrap-server localhost:9092
@@ -145,7 +150,7 @@ bin/kafka-topics.sh \
 List topics:
 
 ```bash
-bin/kafka-topics.sh \
+kafka-topics.sh \
 --list \
 --bootstrap-server localhost:9092
 ```
@@ -153,7 +158,7 @@ bin/kafka-topics.sh \
 Start a producer:
 
 ```bash
-bin/kafka-console-producer.sh \
+kafka-console-producer.sh \
 --topic test \
 --bootstrap-server localhost:9092
 ```
