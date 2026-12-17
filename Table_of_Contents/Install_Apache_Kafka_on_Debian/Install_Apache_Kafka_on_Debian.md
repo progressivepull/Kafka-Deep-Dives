@@ -184,7 +184,7 @@ kafka-console-consumer.sh \
 --bootstrap-server localhost:9092
 ```
 
-<img src="Install_Apache_Kafka_on_Debian_media/media/image2.png" style="width:8.5in;height:5.0in" />
+<img src="Install_Apache_Kafka_on_Debian_media/media/image2.png" style="width:9.5in;height:5.0in" />
 
 Type messages in the producer terminal and verify they appear in the consumer terminal.
 
