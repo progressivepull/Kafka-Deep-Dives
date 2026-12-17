@@ -288,7 +288,7 @@ The Maven exec:java command can resolve the execution plugin automatically. You 
 
 ## 7. Kafka Producer and Consumer architecture
 
-<img src="Apache_Kafka_Java_Example—Producer_and_Consumer_media/media/image2.png" style="width:5.0in;height:6.0in" />
+<img src="Apache_Kafka_Java_Example—Producer_and_Consumer_media/media/image2.png" style="width:6.0in;height:6.0in" />
 
 ## 8. Expected output
 PRODUCER OUTPUT
