@@ -8,10 +8,16 @@
 **Debian Linux**
 * [How to install Apache Kafka on Debian](./Table_of_Contents/Install_Apache_Kafka_on_Debian/Install_Apache_Kafka_on_Debian.md)
                          
-**Java**
+**List Java Application**
 * [Common_Apache_Kafka_Examples_Using_Java](./Table_of_Contents/Common_Apache_Kafka_Examples_Using_Java/Common_Apache_Kafka_Examples_Using_Java.md)
-  
-* [Apache Kafka Java Example—Producer and Consumer](./Table_of_Contents/Apache_Kafka_Java_Example—Producer_and_Consumer/Apache_Kafka_Java_Example—Producer_and_Consumer.md)
+
+**Java Application**  
+Beginner
+* [Simple Producer and Consumer](./Table_of_Contents/Apache_Kafka_Java_Example—Producer_and_Consumer/Apache_Kafka_Java_Example—Producer_and_Consumer.md)
+* [Producer with Message Keys](./Table_of_Contents/Producer_with_Message_Keys/Producer_with_Message_Keys.md)
+Intermediate
+* [JSON Producer and Consumer](./Table_of_Contents/JSON_Producer_and_Consumer/JSON_Producer_and_Consumer.md)
+* [Consumer Groups](./Table_of_Contents/Consumer_Groups/Consumer_Groups.md)
 
 
 
