@@ -188,3 +188,5 @@ Returns the partition to which Kafka wrote the message.
 - **Event processing:** Use deviceId to maintain event ordering for each device.
 
 **Summary:** Kafka message keys are important when you need consistent partition routing and per-key message ordering. They are particularly useful in applications that process customer orders, transactions, and event streams.
+
+# [README](./../../README.md)

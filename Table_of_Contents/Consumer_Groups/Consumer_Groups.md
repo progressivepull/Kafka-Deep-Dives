@@ -397,3 +397,5 @@ For example, with three partitions and three consumers, if Consumer-3 stops, its
 Key takeaway: Kafka Consumer Groups enable horizontal scaling by distributing topic partitions across multiple consumers. This increases processing capacity while ensuring each partition is assigned to only one consumer within the same group at a time.
 
 For production applications, also consider manual offset management, retry handling, dead-letter topics, and graceful shutdown to avoid message loss or unintended duplicate processing.
+
+# [README](./../../README.md)
