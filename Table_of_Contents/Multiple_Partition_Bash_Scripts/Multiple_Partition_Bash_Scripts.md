@@ -20,7 +20,7 @@ This tutorial runs a Java Kafka producer and **three Java consumer processes** i
 
 ## Project structure
 
-<img src="Multiple_Partition_Bash_Scripts_media/media/image1.png" style="width:6.0in;height:6.0in" />
+<img src="Multiple_Partition_Bash_Scripts_media/media/image1.png" style="width:8.0in;height:6.0in" />
 
 
 Multiple_Partition_ Bash_Scripts_media
