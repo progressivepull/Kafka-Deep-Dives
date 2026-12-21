@@ -8,10 +8,10 @@ We will use:
 - Maven: Manage project dependencies.
 - Kafka topic: json-topic.
 ## 1. Kafka JSON Producer and Consumer Architecture
-<img src="JSON_Producer_and_Consumer_media/media/image1.png" style="width:6.0in;height:6.0in" />
+<img src="JSON_Producer_and_Consumer_media/media/image1.png" style="width:8.0in;height:6.0in" />
 
 ## 2. Maven Project Structure
-<img src="JSON_Producer_and_Consumer_media/media/image2.png" style="width:6.0in;height:6.0in" />
+<img src="JSON_Producer_and_Consumer_media/media/image2.png" style="width:8.0in;height:6.0in" />
 
 ## 3. Maven Dependencies — pom.xml
 The following Maven configuration includes Kafka clients and Jackson.
