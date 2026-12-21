@@ -13,7 +13,7 @@
 
 **Java Application**  
 Beginner                        
-* [Simple Producer and Consumer](./Table_of_Contents/Apache_Kafka_Java_Example—Producer_and_Consumer/Apache_Kafka_Java_Example—Producer_and_Consumer.md)
+* [Simple Producer and Consumer](./Table_of_Contents/Simple_Producer_and_Consumer/Simple_Producer_and_Consumer.md)
 * [Producer with Message Keys](./Table_of_Contents/Producer_with_Message_Keys/Producer_with_Message_Keys.md)
 
 Intermediate                        
