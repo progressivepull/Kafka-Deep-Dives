@@ -4,7 +4,7 @@ This example demonstrates how to create a Kafka Producer and Consumer using Java
 The project uses Java 17+, Maven, and the Apache Kafka Java client.
 ## 1. Project structure
 
-<img src="Apache_Kafka_Java_Example—Producer_and_Consumer_media/media/image1.png" style="width:6.0in;height:5.0in" />
+<img src="Simple_Producer_and_Consumer_media/media/image1.png" style="width:6.0in;height:5.0in" />
 
 ## 2. Maven configuration — pom.xml
 The following Maven configuration includes the Kafka client dependency and Java compiler settings.
@@ -157,7 +157,7 @@ String value = "Customer order created";
 
 The value contains the actual message data that the producer sends to Kafka.
 
-<img src="Apache_Kafka_Java_Example—Producer_and_Consumer_media/media/image3.png" style="width:5.0in;height:6.0in" />
+<img src="Simple_Producer_and_Consumer_media/media/image3.png" style="width:5.0in;height:6.0in" />
 
 **Other Kafka serializers**
 Kafka supports different serializers depending on the Java data type.
@@ -288,7 +288,7 @@ The Maven exec:java command can resolve the execution plugin automatically. You 
 
 ## 7. Kafka Producer and Consumer architecture
 
-<img src="Apache_Kafka_Java_Example—Producer_and_Consumer_media/media/image2.png" style="width:6.0in;height:6.0in" />
+<img src="Simple_Producer_and_Consumer_media/media/image2.png" style="width:6.0in;height:6.0in" />
 
 ## 8. Expected output
 PRODUCER OUTPUT
