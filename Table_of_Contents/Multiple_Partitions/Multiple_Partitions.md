@@ -23,12 +23,12 @@ This example demonstrates how to use Apache Kafka with Java to process messages 
 
 ## How multiple partitions work
 
-<img src="Multiple_Partitions_media/media/image1.png" style="width:6.0in;height:6.0in" />
+<img src="Multiple_Partitions_media/media/image1.png" style="width:8.0in;height:6.0in" />
 
 
 ## Project structure
 
-<img src="Multiple_Partitions_media/media/image2.png" style="width:6.0in;height:6.0in" />
+<img src="Multiple_Partitions_media/media/image2.png" style="width:9.0in;height:6.0in" />
 
 ## 1. pom.xml
 
