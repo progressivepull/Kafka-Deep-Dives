@@ -14,13 +14,13 @@ Technologies used:
 
 ## 1. Kafka Consumer Group Architecture
 
-<img src="Consumer_Groups_media/media/image1.png" style="width:6.0in;height:6.0in" />
+<img src="Consumer_Groups_media/media/image1.png" style="width:8.0in;height:6.0in" />
 
 
 Each partition is assigned to only one consumer within a consumer group at a time. With three partitions and three active consumers, Kafka can assign one partition to each consumer.
 
 ## 2. Maven Project Structure
-<img src="Consumer_Groups_media/media/image2.png" style="width:6.0in;height:6.0in" />
+<img src="Consumer_Groups_media/media/image2.png" style="width:8.0in;height:6.0in" />
 
 
 ## 3. Maven Dependencies — pom.xml
