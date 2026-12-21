@@ -19,8 +19,8 @@ Beginner
 Intermediate                        
 * [JSON Producer and Consumer](./Table_of_Contents/JSON_Producer_and_Consumer/JSON_Producer_and_Consumer.md)
 * [Consumer Groups](./Table_of_Contents/Consumer_Groups/Consumer_Groups.md)
-
-
+* [Multiple Partitions](./Table_of_Contents/Multiple_Partitions/Multiple_Partitions.md)
+* [Multiple Partition Bash Scripts](./Table_of_Contents/Multiple_Partition_Bash_Scripts/Multiple_Partition_Bash_Scripts.md)
 
 # Introduction to Apache Kafka
 
