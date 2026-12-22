@@ -91,6 +91,51 @@ Multiple consumers can work together as a consumer group to increase processing 
 * Microservices communication
 * Internet of Things (IoT) data collection
 
+
+# Best Kafka management tools for Debian
+
+
+**1. Conduktor**
+- Desktop graphical interface.
+- Browse topics and messages.
+- Manage consumer groups.
+- Inspect Kafka clusters.
+- You have already been testing this tool.
+  
+  Good desktop option
+
+[Condukor Official Website](https://www.conduktor.io/)
+
+**2. Kafka UI**
+- Browser-based dashboard.
+- View topics and messages.
+- Create and delete topics.
+- Inspect consumer groups.
+- Monitor broker information.
+  
+  My recommendation for Debian
+
+[Kafka UI Official Website](https://github.com/provectus/kafka-ui)
+
+**3. AKHQ**
+- Web-based Kafka management.
+- Browse topics and messages.
+- Manage consumer groups.
+- View Kafka configuration.
+
+(AKHQ Official Website)[https://akhq.io/]
+
+
+**4. Kafdrop**
+- Lightweight web interface.
+- Browse Kafka topics.
+- View messages.
+- Inspect partitions and offsets.
+
+
+(Kafdrop Official Website)[https://github.com/obsidiandynamics/kafdrop)
+
+
 # Your services
 | Service	| Address| 
 |---------------|---------------------------------| 
