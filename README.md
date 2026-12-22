@@ -137,7 +137,7 @@ If the installation works, you'll see:
 Hello from Docker!
 ```
 
-**Start Condukor Console
+**Start Condukor Console**
 ```bash
 curl -fL https://releases.conduktor.io/quick-start | docker compose -f - up
 ```
