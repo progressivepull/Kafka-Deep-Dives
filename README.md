@@ -91,6 +91,58 @@ Multiple consumers can work together as a consumer group to increase processing 
 * Microservices communication
 * Internet of Things (IoT) data collection
 
+## Condukor Console 
+**Start Docker**
+
+Start the Docker service:
+```bash
+sudo systemctl start docker
+```
+Enable Docker at startup:
+```bash
+sudo systemctl enable docker
+ ```
+
+Check its status:
+```bash
+sudo systemctl status docker
+```
+You should see:
+```
+Active: active (running)
+```
+Press q to exit the status screen.
+
+**Verify Docker installation**
+
+Check the Docker version:
+
+```bash
+docker --version
+```
+
+Check Docker Compose:
+```bash
+docker compose version
+ ```
+
+Run your first Docker container:
+
+```bash
+sudo docker run hello-world
+```
+If the installation works, you'll see:
+
+```
+Hello from Docker!
+```
+
+**Start Condukor Console
+```bash
+curl -fL https://releases.conduktor.io/quick-start | docker compose -f - up
+```
+Access the Console at localhost:8080
+
 # Basic Commands
 Since you're running Kafka in KRaft mode (without ZooKeeper), you must initialize Kafka's storage before starting the broker.
 
