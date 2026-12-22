@@ -123,7 +123,7 @@ Multiple consumers can work together as a consumer group to increase processing 
 - Manage consumer groups.
 - View Kafka configuration.
 
-(AKHQ Official Website)[https://akhq.io/]
+[AKHQ Official Website](https://akhq.io/)
 
 
 **4. Kafdrop**
@@ -133,7 +133,7 @@ Multiple consumers can work together as a consumer group to increase processing 
 - Inspect partitions and offsets.
 
 
-(Kafdrop Official Website)[https://github.com/obsidiandynamics/kafdrop)
+[Kafdrop Official Website](https://github.com/obsidiandynamics/kafdrop)
 
 
 # Your services
