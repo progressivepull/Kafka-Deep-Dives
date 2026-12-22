@@ -126,7 +126,7 @@ Important: Format storage only once for a new cluster. Don't reformat existing K
 **Standard stop command**
 
 ```bash
-bin/kafka-server-stop.sh
+kafka-server-stop.sh
 ```
 This sends a SIGTERM signal to the kafka.Kafka JVM process so it can flush logs and shut down gracefully.
 
