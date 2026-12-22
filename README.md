@@ -96,21 +96,17 @@ Since you're running Kafka in KRaft mode (without ZooKeeper), you must initializ
 
 ## Initialize Kafka storage
 **From your Kafka installation directory:**
-```bash
-cd /opt/kafka
-```
 
 **Generate a Kafka cluster ID:**
 ```bash
-KAFKA_CLUSTER_ID=$(bin/kafka-storage.sh random-uuid)
+KAFKA_CLUSTER_ID=$(kafka-storage.sh random-uuid)
 ```
-
 
 **Format the storage using your configuration:**
 ```bash
-bin/kafka-storage.sh format \
+kafka-storage.sh format \
   -t "$KAFKA_CLUSTER_ID" \
-  -c config/server.properties \
+  -c /opt/kafka/config/server.properties \
   --standalone
 ```
 
@@ -118,7 +114,7 @@ This creates the required metadata files and initializes the storage.'
 
 **Start Kafka**
 ```bash
-bin/kafka-server-start.sh config/server.properties
+kafka-server-start.sh /opt/kafka/config/server.properties
 ````
 
 
