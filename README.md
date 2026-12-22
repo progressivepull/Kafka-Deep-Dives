@@ -94,7 +94,7 @@ Multiple consumers can work together as a consumer group to increase processing 
 # Your services
 | Service	| Address| 
 |---------------|---------------------------------| 
-| Conduktor | Console	http://localhost:8080| 
+| Conduktor Console | 	http://localhost:8080| 
 | Kafka UI	| http://localhost:8085| 
 
 # Condukor Console 
