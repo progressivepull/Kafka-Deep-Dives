@@ -122,7 +122,34 @@ It should display your cluster ID and node ID.
 
 Important: Format storage only once for a new cluster. Don't reformat existing Kafka data because that can destroy your stored topics and messages.
 
-## Delete a Kafka Topic (Debian)
+## Stop Kafka Server
+**Standard stop command**
+
+```bash
+bin/kafka-server-stop.sh
+```
+This sends a SIGTERM signal to the kafka.Kafka JVM process so it can flush logs and shut down gracefully.
+
+**Verify it stopped**
+
+Wait a few seconds and check whether any Kafka Java process is still running:
+```bash
+jps -l | grep -i kafka
+```
+If nothing prints, Kafka has stopped and it's safe to wipe /tmp/kraft-combined-logs and re-format.
+
+** If it's still running**
+- Started via systemd:bash
+```bash
+sudo systemctl stop kafka
+```
+
+- Process stuck after kafka-server-stop.sh: Find the PID from jps -l (or pgrep -f kafka.Kafka) and force-stop it:bash
+```bash
+kill -9 <PID>
+```
+
+## Delete a Kafka Topic 
 **Delete a topic**
 ```bash
 kafka-topics.sh --delete \
