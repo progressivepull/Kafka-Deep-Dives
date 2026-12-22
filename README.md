@@ -91,6 +91,41 @@ Multiple consumers can work together as a consumer group to increase processing 
 * Microservices communication
 * Internet of Things (IoT) data collection
 
+# Basic Commands
+Since you're running Kafka in KRaft mode (without ZooKeeper), you must initialize Kafka's storage before starting the broker.
+
+## 1. Initialize Kafka storage
+From your Kafka installation directory:
+```bash
+cd /opt/kafka
+```
+
+Generate a Kafka cluster ID:
+```bash
+KAFKA_CLUSTER_ID=$(bin/kafka-storage.sh random-uuid)
+```
+
+
+Format the storage using your configuration:
+```bash
+kafka-storage.sh format \
+  -t "$KAFKA_CLUSTER_ID" \
+  -c config/server.properties \
+  --standalone
+```
+
+
+This creates the required metadata files and initializes the storage.
+2. Start Kafka
+```bash
+kafka-server-start.sh config/server.properties
+````
+
+
+It should display your cluster ID and node ID.
+
+Important: Format storage only once for a new cluster. Don't reformat existing Kafka data because that can destroy your stored topics and messages.
+
 
 ## Conclusion
 
