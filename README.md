@@ -91,7 +91,13 @@ Multiple consumers can work together as a consumer group to increase processing 
 * Microservices communication
 * Internet of Things (IoT) data collection
 
-## Condukor Console 
+# Your services
+| Service	| Address| 
+|---------------|---------------------------------| 
+| Conduktor | Console	http://localhost:8080| 
+| Kafka UI	| http://localhost:8085| 
+
+# Condukor Console 
 **Start Docker**
 
 Start the Docker service:
@@ -142,6 +148,35 @@ Hello from Docker!
 curl -fL https://releases.conduktor.io/quick-start | docker compose -f - up
 ```
 Access the Console at localhost:8080
+
+# Kafka UI 
+
+**Check existing containers**
+
+Open your terminal and run:
+```bash
+docker ps -a
+```
+Look for a container named kafka-ui.
+
+**If do not see kafka-ui running**
+
+Start Kafka UI on port 8085
+```bash
+docker run -d \
+  --name kafka-ui \
+  --network john_default \
+  -p 8085:8080 \
+  -e DYNAMIC_CONFIG_ENABLED=true \
+  -e KAFKA_CLUSTERS_0_NAME=local \
+  -e KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=redpanda-0:9092 \
+  ghcr.io/kafbat/kafka-ui:latest
+```
+
+**Start Kafka-ui**
+```bash
+docker start kafka-ui
+```
 
 # Basic Commands
 Since you're running Kafka in KRaft mode (without ZooKeeper), you must initialize Kafka's storage before starting the broker.
