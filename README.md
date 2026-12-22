@@ -97,7 +97,7 @@ Multiple consumers can work together as a consumer group to increase processing 
 | Conduktor Console | 	http://localhost:8080| 
 | Kafka UI	| http://localhost:8085| 
 
-# Condukor Console 
+# Docker
 **Start Docker**
 
 Start the Docker service:
@@ -142,6 +142,9 @@ If the installation works, you'll see:
 ```
 Hello from Docker!
 ```
+
+
+# Condukor Console 
 
 **Start Condukor Console**
 ```bash
