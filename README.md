@@ -108,7 +108,7 @@ KAFKA_CLUSTER_ID=$(bin/kafka-storage.sh random-uuid)
 
 **Format the storage using your configuration:**
 ```bash
-kafka-storage.sh format \
+bin/kafka-storage.sh format \
   -t "$KAFKA_CLUSTER_ID" \
   -c config/server.properties \
   --standalone
@@ -118,7 +118,7 @@ This creates the required metadata files and initializes the storage.'
 
 **Start Kafka**
 ```bash
-kafka-server-start.sh config/server.properties
+bin/kafka-server-start.sh config/server.properties
 ````
 
 
