@@ -76,7 +76,7 @@ Multiple consumers can work together as a consumer group to increase processing 
 3. Consumers subscribe to topics and read messages.
 4. Kafka retains messages for a configurable period, allowing consumers to replay historical data if needed.
 
-<img src="README_media/media/image1.png" style="width:6.5in;height:3.5in" />
+<img src="README_media/media/image1.png" style="width:7.5in;height:3.5in" />
 				
 * **Producer:** Applications, microservices, database changes, and log files.
 * **Kafka Topic:** A logical channel that organizes messages.
@@ -94,6 +94,221 @@ Multiple consumers can work together as a consumer group to increase processing 
 * Microservices communication
 * Internet of Things (IoT) data collection
 
+
+# Best Kafka management tools for Debian
+
+
+**1. Conduktor**
+- Desktop graphical interface.
+- Browse topics and messages.
+- Manage consumer groups.
+- Inspect Kafka clusters.
+- You have already been testing this tool.
+  
+  Good desktop option
+
+[Condukor Official Website](https://www.conduktor.io/)
+
+**2. Kafka UI**
+- Browser-based dashboard.
+- View topics and messages.
+- Create and delete topics.
+- Inspect consumer groups.
+- Monitor broker information.
+  
+  My recommendation for Debian
+
+[Kafka UI Official Website](https://github.com/provectus/kafka-ui)
+
+**3. AKHQ**
+- Web-based Kafka management.
+- Browse topics and messages.
+- Manage consumer groups.
+- View Kafka configuration.
+
+[AKHQ Official Website](https://akhq.io/)
+
+
+**4. Kafdrop**
+- Lightweight web interface.
+- Browse Kafka topics.
+- View messages.
+- Inspect partitions and offsets.
+
+
+[Kafdrop Official Website](https://github.com/obsidiandynamics/kafdrop)
+
+
+# Your services
+| Service	| Address| 
+|---------------|---------------------------------| 
+| Conduktor Console | 	http://localhost:8080| 
+| Kafka UI	| http://localhost:8085| 
+
+# Docker
+**Start Docker**
+
+Start the Docker service:
+```bash
+sudo systemctl start docker
+```
+Enable Docker at startup:
+```bash
+sudo systemctl enable docker
+ ```
+
+Check its status:
+```bash
+sudo systemctl status docker
+```
+You should see:
+```
+Active: active (running)
+```
+Press q to exit the status screen.
+
+**Verify Docker installation**
+
+Check the Docker version:
+
+```bash
+docker --version
+```
+
+Check Docker Compose:
+```bash
+docker compose version
+ ```
+
+Run your first Docker container:
+
+```bash
+sudo docker run hello-world
+```
+If the installation works, you'll see:
+
+```
+Hello from Docker!
+```
+
+
+# Condukor Console 
+
+**Start Condukor Console**
+```bash
+curl -fL https://releases.conduktor.io/quick-start | docker compose -f - up
+```
+Access the Console at localhost:8080
+
+# Kafka UI 
+
+**Check existing containers**
+
+Open your terminal and run:
+```bash
+docker ps -a
+```
+Look for a container named kafka-ui.
+
+**If do not see kafka-ui running**
+
+Start Kafka UI on port 8085
+```bash
+docker run -d \
+  --name kafka-ui \
+  --network john_default \
+  -p 8085:8080 \
+  -e DYNAMIC_CONFIG_ENABLED=true \
+  -e KAFKA_CLUSTERS_0_NAME=local \
+  -e KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS=redpanda-0:9092 \
+  ghcr.io/kafbat/kafka-ui:latest
+```
+
+**Start Kafka-ui**
+```bash
+docker start kafka-ui
+```
+
+# Basic Commands
+Since you're running Kafka in KRaft mode (without ZooKeeper), you must initialize Kafka's storage before starting the broker.
+
+## Initialize Kafka storage
+**From your Kafka installation directory:**
+
+**Generate a Kafka cluster ID:**
+```bash
+KAFKA_CLUSTER_ID=$(kafka-storage.sh random-uuid)
+```
+
+**Format the storage using your configuration:**
+```bash
+kafka-storage.sh format \
+  -t "$KAFKA_CLUSTER_ID" \
+  -c /opt/kafka/config/server.properties \
+  --standalone
+```
+
+This creates the required metadata files and initializes the storage.'
+
+**Start Kafka**
+```bash
+kafka-server-start.sh /opt/kafka/config/server.properties
+````
+
+
+It should display your cluster ID and node ID.
+
+Important: Format storage only once for a new cluster. Don't reformat existing Kafka data because that can destroy your stored topics and messages.
+
+## Stop Kafka Server
+**Standard stop command**
+
+```bash
+kafka-server-stop.sh
+```
+This sends a SIGTERM signal to the kafka.Kafka JVM process so it can flush logs and shut down gracefully.
+
+**Verify it stopped**
+
+Wait a few seconds and check whether any Kafka Java process is still running:
+```bash
+jps -l | grep -i kafka
+```
+If nothing prints, Kafka has stopped and it's safe to wipe /tmp/kraft-combined-logs and re-format.
+
+** If it's still running**
+- Started via systemd:bash
+```bash
+sudo systemctl stop kafka
+```
+
+- Process stuck after kafka-server-stop.sh: Find the PID from jps -l (or pgrep -f kafka.Kafka) and force-stop it:bash
+```bash
+kill -9 <PID>
+```
+
+## Delete a Kafka Topic 
+**Delete a topic**
+```bash
+kafka-topics.sh --delete \
+  --topic my-topic \
+  --bootstrap-server localhost:9092
+```
+
+**Replace my-topic with your topic name.**
+List topics
+```bash
+kafka-topics.sh --list \
+  --bootstrap-server localhost:9092
+```
+
+
+**Verify topic deletion**
+```bash
+kafka-topics.sh --describe \
+  --topic my-topic \
+  --bootstrap-server localhost:9092
+```
 
 ## Conclusion
 
