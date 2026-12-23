@@ -7,7 +7,10 @@
 
 **Debian Linux**
 * [How to install Apache Kafka on Debian](./Table_of_Contents/Install_Apache_Kafka_on_Debian/Install_Apache_Kafka_on_Debian.md)
-                         
+
+**Problems and Fixes**  
+* [Conduktor and Debian Kafka connecting to different Kafka Brokers](./Table_of_Contents/Conduktor_and_Kafka_Different_Brokers/Conduktor_and_Kafka_Different_Brokers.md)
+                       
 **List Java Application**
 * [Common_Apache_Kafka_Examples_Using_Java](./Table_of_Contents/Common_Apache_Kafka_Examples_Using_Java/Common_Apache_Kafka_Examples_Using_Java.md)
 
