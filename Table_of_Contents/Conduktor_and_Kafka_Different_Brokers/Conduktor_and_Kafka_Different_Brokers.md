@@ -5,16 +5,16 @@ Your Conduktor and Debian Kafka commands are connecting to different Kafka broke
 
 In Conduktor click on **Settings**
 
-<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image1.png" style="width:4.0in;height:3.0in" />
+<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image1.png" style="width:8.0in;height:6.0in" />
 
 Select the **Clusters** from the left side of the website. The click on the three dots then **Edit configuration**.
-<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image2.png" style="width:4.0in;height:3.0in" />
+<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image2.png" style="width:8.0in;height:6.0in" />
 
 Your Conduktor configuration says:
 Cluster Name: local-kafka
 Bootstrap Servers: redpanda-0:9092
 
-<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image3.png" style="width:4.0in;height:3.0in" />
+<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image3.png" style="width:8.0in;height:6.0in" />
 
 
 But your Debian command connects to:
@@ -51,11 +51,11 @@ Try:
 docker exec -it redpanda-0 \
   rpk topic list
 ```
-<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image4.png" style="width:7.0in;height:3.0in" />
+<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image4.png" style="width:7.0in;height:4.0in" />
 
 This should show the topics available in Redpanda.
 
-<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image5.png" style="width:4.0in;height:3.0in" />
+<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image5.png" style="width:8.0in;height:6.0in" />
 
 ## Fix
 You can configure Conduktor to connect to your Apache Kafka installation under /opt/kafka instead of Redpanda.
@@ -195,6 +195,6 @@ I want to identify the actual Conduktor container and its Docker network.
 
 ## 4. Our target configuration
 
-<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image7.png" style="width:4.0in;height:3.0in" />
+<img src="Conduktor_and_Kafka_Different_Brokers_media/media/image7.png" style="width:8.0in;height:6.0in" />
 
 Send me the output of docker ps -a before restarting anything. We'll finish the connection without disturbing your Redpanda installation.
