@@ -24,6 +24,15 @@ Intermediate
 * [Consumer Groups](./Table_of_Contents/Consumer_Groups/Consumer_Groups.md)
 * [Multiple Partitions](./Table_of_Contents/Multiple_Partitions/Multiple_Partitions.md)
 * [Multiple Partition Bash Scripts](./Table_of_Contents/Multiple_Partition_Bash_Scripts/Multiple_Partition_Bash_Scripts.md)
+* [Manual Offset Commit](./Table_of_Contents/Manual_Offset_Commit/Manual_Offset_Commit.md)
+* [Error Handling and Retries](./Table_of_Contents/Error_Handling_and_Retries/Error_Handling_and_Retries.md)
+
+Advanced
+*  [Dead Letter Topic (DLT)](./Table_of_Contents/Dead_Letter_Topic/Dead_Letter_Topic.md)
+*  [Kafka Streams](./Table_of_Contents/Kafk_Streams/Kafk_Streams.md)
+*  [Database Change Data Capture (CDC)](./Table_of_Contents/Database_Change_Data_Capture/Database_Change_Data_Capture.md)
+*  [Kafka to Databricks](./Table_of_Contents/Kafka_to_Databricks/Kafka_to_Databricks.md)
+
 
 # Introduction to Apache Kafka
 
