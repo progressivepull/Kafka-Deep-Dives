@@ -285,12 +285,21 @@ jps -l | grep -i kafka
 ```
 If nothing prints, Kafka has stopped and it's safe to wipe /tmp/kraft-combined-logs and re-format.
 
-** If it's still running**
+**If it's still running**
 - Started via systemd:bash
 ```bash
 sudo systemctl stop kafka
 ```
+**Stop the service and turn off boot auto-start:bash**
+If you run Kafka directly on Linux as a systemd service, stopping it once won't stop boot-time starts, and Restart= in the unit file can revive it after a crash.
+```bash
+sudo systemctl disable --now kafka
+```
+To check whether your Apache Kafka service is running, stopped, or failed.
 
+```bash
+sudo systemctl status kafka
+```
 - Process stuck after kafka-server-stop.sh: Find the PID from jps -l (or pgrep -f kafka.Kafka) and force-stop it:bash
 ```bash
 kill -9 <PID>
