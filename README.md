@@ -314,9 +314,11 @@ Possible results:
 | failed         | Failed     |
 | activating     | 	Starting  |
 
+Check whether Kafka starts automatically
 
-3. Check whether Kafka starts automatically
+```bash
 systemctl is-enabled kafka
+```
 - Process stuck after kafka-server-stop.sh: Find the PID from jps -l (or pgrep -f kafka.Kafka) and force-stop it:bash
 ```bash
 kill -9 <PID>
